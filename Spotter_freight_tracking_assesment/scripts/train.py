@@ -4,22 +4,24 @@ import pandas as pd
 from Spotter_freight_tracking_assesment.scripts.clean import clean
 import lightgbm as lgb
 import matplotlib.pyplot as plt
+from clean import clean, feats, BASE
 import os
 
 # feature list
-BASE = [
-    "pickup_lat",
-    "pickup_lon",
-    "delivery_lat",
-    "delivery_lon",
-    "distance",
-    "weight",
-    "w_capped",
-    "w_floor",
-    "dist_fixed",
-    "equipment",
-    "dow",
-]
+# BASE = [
+#     "pickup_lat",
+#     "pickup_lon",
+#     "delivery_lat",
+#     "delivery_lon",
+#     "distance",
+#     "weight",
+#     "w_capped",
+#     "w_floor",
+#     "hav",
+#     "road_ratio",
+#     "equipment",
+#     "dow",
+# ]
 
 
 # load and clean the training data
